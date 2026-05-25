@@ -1,0 +1,69 @@
+// Q1 // Take a positive number from user
+// let number = parseFloat(prompt("Enter a positive number:"));
+
+// // Display the results
+// document.write("Number: " + number + "<br>");
+// document.write("Round off value: " + Math.round(number) + "<br>");
+// document.write("Floor value: " + Math.floor(number) + "<br>");
+// document.write("Ceil value: " + Math.ceil(number));
+
+ 
+// Q2// Take a negative floating point number from user
+// let number = parseFloat(prompt("Enter a negative floating point number:"));
+
+// // Display the results
+// document.write("Number: " + number + "<br>");
+// document.write("Round off value: " + Math.round(number) + "<br>");
+// document.write("Floor value: " + Math.floor(number) + "<br>");
+// document.write("Ceil value: " + Math.ceil(number));
+
+// Q3// Take number input from user
+// let number = parseFloat(prompt("Enter a number:"));
+
+// // Get absolute value
+// let absValue = Math.abs(number);
+
+// // Display result
+// document.write("The absolute value of " + number + " is " + absValue);
+
+// Simulate a dice roll (1 to 6)
+
+
+// Q4// let diceValue = Math.floor(Math.random() * 6) + 1;
+
+// // Display result in browser
+// document.write("Dice value: " + diceValue);
+
+// Q5// Simulate a coin toss (Heads or Tails)
+// let coin = Math.random() < 0.5 ? "Heads" : "Tails";
+
+// Display result in browser
+// document.write("Coin value: " + coin);
+
+// Q6// Generate a random number between 1 and 100
+// let randomNumber = Math.floor(Math.random() * 100) + 1;
+
+// // Display result in browser
+// document.write("Random number between 1 and 100: " + randomNumber);
+
+// Q7// Ask user for weight
+// let userInput = prompt("Enter your weight (e.g. 50, 50kgs, 50.2kgs, 50.2kilograms):");
+
+// // Extract numeric value using parseFloat
+// let weight = parseFloat(userInput);
+
+// // Display result in browser
+// document.write("Your weight is: " + weight + " kg");
+
+// Q8// Generate a random secret number between 1 and 10
+// let secretNumber = Math.floor(Math.random() * 10) + 1;
+
+// // Ask user to guess the number
+// let userGuess = parseInt(prompt("Guess a number between 1 and 10:"));
+
+// // Check the guess
+// if (userGuess === secretNumber) {
+//     document.write("Congratulations! You guessed the correct number: " + secretNumber);
+// } else {
+//     document.write("Sorry! The correct number was: " + secretNumber);
+// }
